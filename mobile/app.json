@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "CPNS 2026",
+    "slug": "cpns-2026",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1b4f8a",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "2ba2ac14-89ec-4835-9a77-80689df1cd1c"
+      }
+    },
+    "owner": "ivan01",
+    "runtimeVersion": "exposdk:58.0.0",
+    "updates": {
+      "url": "https://u.expo.dev/2ba2ac14-89ec-4835-9a77-80689df1cd1c"
+    }
+  }
+}
